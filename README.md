@@ -21,15 +21,14 @@ Trabajo práctico integrador: *Implementación de modelos de aprendizaje automá
 ├── data/                           # train.csv, test.csv, prod.csv (se generan en la etapa 2)
 ├── logs/bitacora.csv               # Bitácora de predicciones
 ├── predicciones/                   # Salidas del script por lotes
-└── notebooks/
-    ├── Etapa2_Preparacion_de_datos.ipynb
-    ├── Etapa3_Modelado.ipynb
-    └── (monitoreo e interpretación: se agregan en las etapas 5 y 6)
+├── notebook.ipynb                  # Notebook único con todas las etapas
+├── monitoreo/                      # Resultados del monitoreo (CSV)
+└── interpretacion/                 # Resultados de la interpretación (CSV)
 ```
 
 ## Cómo ejecutar cada parte
 
-**1. Preparación y modelado (Google Colab).** Abrir los notebooks en orden en Colab, subir `UCI_Credit_Card.csv` cuando lo pida el Etapa 2 y copiar `src/features.py` generado. La etapa 2 crea `data/train.csv`, `data/test.csv` y `data/prod.csv` (el lote de producción, que no se toca hasta el monitoreo). La etapa 3 entrena los modelos y guarda `models/modelo_v1.*`.
+**1. Preparación, modelado, monitoreo e interpretación (Google Colab).** Abrir `notebook.ipynb` en Colab y subir `UCI_Credit_Card.csv` cuando lo pida. El notebook recorre todas las etapas: la preparación crea `data/train.csv`, `data/test.csv` y `data/prod.csv` (el lote de producción, que no se toca hasta el monitoreo); el modelado guarda `models/modelo_v1.*`; el monitoreo y la interpretación guardan sus resultados en `monitoreo/` e `interpretacion/`. Requiere `src/features.py` y `src/predict.py`, incluidos en este repositorio.
 
 **2. Instalación local.**
 ```bash
