@@ -62,7 +62,10 @@ Cada predicción, desde la aplicación o desde el script por lotes, agrega una f
 3. Verificar que las versiones de `requirements.txt` coincidan con las del entrenamiento.
 
 ## Organización del trabajo
-Backlog y sprints en GitHub Projects: *(agregar enlace)*.
+Backlog y sprints en GitHub Projects: https://github.com/users/lucas-propato/projects/1.
 
 ## Integrantes
-*(agregar nombres)*
+- Lucas Fabrizio Propato
+- Integrante 2
+- Integrante 3
+- Integrante 4
