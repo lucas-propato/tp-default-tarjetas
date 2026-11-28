@@ -1,0 +1,9 @@
+,Evaluación offline,Producción (lote),Diferencia
+PR-AUC,0.5597,0.5804,0.0207
+ROC-AUC,0.7876,0.8097,0.0222
+Recall@20%,0.515,0.5397,0.0248
+Precisión@20%,0.5735,0.5733,-0.0002
+Recall (umbral fijo),0.5123,0.5105,-0.0019
+Precisión (umbral fijo),0.5751,0.6123,0.0372
+% de clientes marcados (umbral fijo),0.1984,0.1771,-0.0213
+% de morosos reales,0.2227,0.2124,-0.0103

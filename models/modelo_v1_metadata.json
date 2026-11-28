@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "modelo": "LightGBM",
+  "fecha_entrenamiento": "2026-11-28T16:40:30",
+  "umbral": 0.32868408151571316,
+  "capacidad_contacto": 0.2,
+  "metricas_evaluacion": {
+    "ROC-AUC": 0.7875566498131068,
+    "PR-AUC": 0.5597180445970726,
+    "Recall@20%": 0.5149647887323944,
+    "Precisi\u00f3n@20%": 0.5735294117647058
+  },
+  "ic95_pr_auc": [
+    0.5299179085395248,
+    0.5935160769231957
+  ],
+  "ic95_recall_top20": [
+    0.49128300363201627,
+    0.5403193818900479
+  ],
+  "proporcion_morosos_train": 0.2227450980392157,
+  "sklearn": "1.6.1"
+}
