@@ -59,6 +59,7 @@ Cada predicción, desde la aplicación o desde el script por lotes, agrega una f
 1. Subir el repositorio a GitHub (con `models/`, `src/`, `app.py` y `requirements.txt`).
 2. En https://share.streamlit.io, elegir el repositorio y el archivo `app.py`.
 3. Verificar que las versiones de `requirements.txt` coincidan con las del entrenamiento.
+4. Aplicación publicada: https://tp-default-tarjetas.streamlit.app/
 
 ## Organización del trabajo
 Backlog y sprints en GitHub Projects: https://github.com/users/lucas-propato/projects/1.
