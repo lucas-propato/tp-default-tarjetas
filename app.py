@@ -102,3 +102,10 @@ if st.button('Calcular riesgo', type='primary'):
     else:
         st.success('**No contactar**: riesgo por debajo del umbral.')
     st.caption(f'Calculado en {ms:.1f} ms. La consulta quedó registrada en la bitácora.')
+
+with st.expander('Ver bitácora de consultas'):
+    ruta = CARPETA / 'logs' / 'bitacora.csv'
+    if ruta.exists():
+        st.dataframe(pd.read_csv(ruta).tail(10))
+    else:
+        st.write('Todavía no hay consultas registradas.')
