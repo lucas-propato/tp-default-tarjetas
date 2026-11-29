@@ -4,8 +4,8 @@ Trabajo práctico integrador de la materia **Implementación de modelos de apren
 Estima la probabilidad de que un cliente de tarjeta de crédito **no pague el mes siguiente**, para que Cobranzas decida a quién contactar (capacidad: el 20% de la cartera).
 
 - Aplicación: https://tp-default-tarjetas.streamlit.app
-- Backlog (GitHub Projects): (completar enlace)
-- Integrantes: (completar nombres)
+- Backlog (GitHub Projects): https://github.com/users/lucas-propato/projects/1
+- Integrantes: Lucas Fabrizio Propato, 
 
 ## Cómo está hecho
 1. Los datos (*Default of Credit Card Clients*, UCI / Kaggle) se preparan con un pipeline de scikit-learn (`src/features.py`).
@@ -30,12 +30,12 @@ Estima la probabilidad de que un cliente de tarjeta de crédito **no pague el me
 README.md          qué es y cómo ejecutarlo
 app.py             la aplicación (Streamlit)
 requirements.txt   librerías con versiones fijas
+TP_Integrador_Notebook.ipynb   notebook del trabajo
 src/               features.py (pipeline de preparación de datos)
 models/            modelo_v1.joblib y su metadata
 data/              train.csv, test.csv, prod.csv
 logs/              bitacora.csv
 monitoreo/         resultados del monitoreo
-notebooks/         notebook del trabajo
 ```
 
 ## Ejecutarla en una computadora
