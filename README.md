@@ -5,7 +5,7 @@ Estima la probabilidad de que un cliente de tarjeta de crédito **no pague el me
 
 - Aplicación: https://tp-default-tarjetas.streamlit.app
 - Backlog (GitHub Projects): https://github.com/users/lucas-propato/projects/1
-- Integrantes: Lucas Fabrizio Propato,
+- Integrantes: Lucas Fabrizio Propato, María Lucía Grevisse, Carlos Andrey Murillo Zamora y Franco Nehuen Montesinos.
 
 ## Cómo está hecho
 1. Los datos (*Default of Credit Card Clients*, UCI / Kaggle) se preparan con un pipeline de scikit-learn (`src/features.py`).
@@ -18,7 +18,7 @@ Estima la probabilidad de que un cliente de tarjeta de crédito **no pague el me
 |---|---|
 | Versión | 1.0.0 |
 | Algoritmo | LightGBM |
-| Fecha de entrenamiento | 2026-11-29T20:03:07 |
+| Fecha de entrenamiento | 2026-12-03T23:28:56 |
 | Umbral de contacto | 0.329 |
 | PR-AUC (evaluación) | 0.560 |
 | Recall@20% (evaluación) | 0.515 |
