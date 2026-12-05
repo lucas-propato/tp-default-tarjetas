@@ -18,7 +18,7 @@ Estima la probabilidad de que un cliente de tarjeta de crédito **no pague el me
 |---|---|
 | Versión | 1.0.0 |
 | Algoritmo | LightGBM |
-| Fecha de entrenamiento | 2026-12-03T23:28:56 |
+| Fecha de entrenamiento | 2026-12-05T14:53:44 |
 | Umbral de contacto | 0.329 |
 | PR-AUC (evaluación) | 0.560 |
 | Recall@20% (evaluación) | 0.515 |

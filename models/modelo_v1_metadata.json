@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "modelo": "LightGBM",
-  "fecha_entrenamiento": "2026-12-03T23:28:56",
+  "fecha_entrenamiento": "2026-12-05T14:53:44",
   "umbral": 0.32868408151571316,
   "capacidad_contacto": 0.2,
   "metricas_evaluacion": {
