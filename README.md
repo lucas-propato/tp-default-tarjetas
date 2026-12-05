@@ -36,6 +36,7 @@ models/            modelo_v1.joblib y su metadata
 data/              train.csv, test.csv, prod.csv
 logs/              bitacora.csv
 monitoreo/         resultados del monitoreo
+analisis_errores/  datos de evaluación con las predicciones y notebook del Error Analysis Dashboard
 ```
 
 ## Ejecutarla en una computadora
